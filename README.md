@@ -32,6 +32,7 @@ I'm currently pursuing a degree in Systems Analysis and Development at UNICID, i
 ## 🧠 Technical Focus
 
 - Growing within the Java ecosystem
-- Database modeling
+- Software architecture and systems design
+- Relational database modeling
 - Cloud deployment with Docker and AWS
-- Distributed systems with Kafka and RabbitMQ
+- Microservices and Distributed systems with Kafka
