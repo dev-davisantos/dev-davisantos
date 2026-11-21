@@ -14,7 +14,7 @@ I'm currently pursuing a degree in Systems Analysis and Development at UNICID, i
 
 ## Interested in:
 
-[![My Skills](https://skillicons.dev/icons?i=aws,docker,kafka,rabbitmq,kotlin,python)](https://github.com/dev-davisantos) 
+[![My Skills](https://skillicons.dev/icons?i=docker,aws,kafka,redis,mongo)](https://github.com/dev-davisantos) 
 
 ---
 
